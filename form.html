@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="" method="post">
+        <div>
+            <label>Admin</label>
+            <input type="text" readonly value="developor">
+        </div>
+        <br>
+        <div>
+            <label>company contact</label>
+            <input type="email" disabled value="www.prg.com">
+        </div>
+        <br>
+        <div>
+            <label>User Name</label>
+            <input type="text" required placeholder="Name" autofocus>
+        </div>
+        <br>
+        <div>
+            <label>Emali</label>
+            <input type="email" required placeholder="somthing@email.com">
+        </div>
+        <br>
+        <div>
+            <label>Password</label>
+            <input type="password" required placeholder="write a complax password" minlength="8" maxlength="16">
+        </div>
+        <br>
+        <div>
+            <label>Subject</label>
+            <input type="password">
+        </div>
+        <br>
+        <div>
+            <label for="che">Agree with terms and conditions</label>
+            <input type="checkbox" id="che" required>
+        </div>
+        <br>
+        <div>
+            <label for="clo">Color</label>
+            <input type="color" id="clo" name="Color">
+        </div>
+        <br>
+        <div>
+            <label for="ran">Range</label>
+            <input type="range" id="ran" name="Range" min="0" max="100" step="20" value="20">
+        </div>
+        <br>
+        <div>
+            <label for="numb">Number</label>
+            <input type="number" id="numb" name="number" min="10" max="100" step="10" value="10">
+        </div>
+        <br>
+        <div>
+            <input type="radio" id="win" name="os" value="Windows" checked >
+            <label for="win">Windows</label>
+        </div>
+        <br>
+        <div>
+            <input type="radio" id="lin" name="os" value="Linux">
+            <label for="lin">Linux</label>
+        </div>
+        <br>
+        <div>
+            <input type="radio" id="mc" name="os" value="Mac">
+            <label for="mc">Mac</label>
+        </div>
+        <br>
+        <input type="hidden" value="ossama">
+        <input type="reset" value="Reset">
+        <input type="submit" value="Save">
+        <hr>
+        <div>
+            <label for="book"></label>
+            <select name="books" id="book">
+                <optgroup label="romantic ">
+                    <option value="1">book1</option>
+                    <option value="2">book2</option>
+                    <option value="3">book3</option>
+                    <option value="4">book4</option>
+                </optgroup>
+                <optgroup label="action">
+                     <option value="5">book5</option>
+                     <option value="6">book5</option>
+                     <option value="7">book5</option>
+                     <option value="8">book5</option>
+                </optgroup>
+            </select>
+        </div>
+        <hr>
+        <div>
+            <textarea name="text" placeholder="write your complane"></textarea>
+        </div>
+        <br>
+        <div>
+            <label for="files">Upload</label>
+            <input id="files" type="file">
+        </div>
+        <br>
+        <div>
+            <label for="Sear">Search</label>
+            <input id="Sear" type="search">
+        </div>
+        <br>
+        <div>
+            <label for="url">URL</label>
+            <input id="url" type="url">
+        </div>
+        <br>
+        <div>
+            <label for="da">Date</label>
+            <input id="da" type="date">
+        </div>
+        <br>
+        <div>
+            <label for="mon">Month</label>
+            <input id="mon" type="month">
+        </div>
+           <br>
+        <div>
+            <label for="tim">Time</label>
+            <input id="tim" type="time">
+        </div>
+           <br>
+        <div>
+            <label for="dti">Date Time</label>
+            <input id="dti" type="datetime">
+        </div>
+        <br>
+        <div>
+            <label for="progm">Programming Languages</label>
+            <input id="progm" list="Programming" name="prog"></input>
+            <datalist id="Programming">
+                <option value="python"></option>
+                <option value="javascript"></option>
+                <option value="C#"></option>
+                <option value="Java"></option>
+                <option value="C++"></option>
+            </datalist>
+        </div>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>مثال dialog</title>
+  <style>
+    #myDialog{
+        align-items: center;
+        color: crimson;
+        font-size: 40px;
+    }
+    #openBtn{
+        text-align: center;
+        color: chartreuse;
+        font-size: 40;
+    }
+  </style>
+</head>
+<body>
+  <button id="openBtn">Open Window</button>
+
+  <dialog id="myDialog">
+    <h2>Hello👋</h2>
+    <p>This is Dialog box using html&lt;dialog&gt;</p>
+    <button id="closeBtn">close</button>
+  </dialog>
+
+  <script>
+    const dialog = document.getElementById("myDialog");
+    const openBtn = document.getElementById("openBtn");
+    const closeBtn = document.getElementById("closeBtn");
+
+    openBtn.addEventListener("click", () => {
+      dialog.showModal(); // أو dialog.show() لغير modal
+    });
+
+    closeBtn.addEventListener("click", () => {
+      dialog.close();
+    });
+  </script>
+</body>
+</html>
